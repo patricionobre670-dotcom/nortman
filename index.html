@@ -4,10 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Barbearia Nortman</title>
+<meta name="claude:search" content="Página de links da Barbearia Nortman, pensada para abrir pelo celular depois de escanear um QR Code. Tem quatro botões grandes: agendar horário no sistema online, chamar no WhatsApp, abrir o Instagram e ver o endereço no mapa, em Limoeiro do Norte. Mostra também os horários de funcionamento de segunda a domingo. Visual claro e sóbrio, com letras pretas e detalhe âmbar, no estilo de barbearia moderna. Parecida com um Linktree.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
 <style>
+/* Layout: coluna única estreita e centralizada, feita para o celular; marca no topo, três botões, rodapé. */
 :root{
   --bg:#e9e8e4;
   --panel:#f6f5f2;
@@ -25,13 +27,26 @@ body{background:var(--bg);color:var(--ink);font-family:var(--font-body);font-siz
 a{color:inherit;text-decoration:none}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<main class="wrap">
+
+<style>
 .wrap{max-width:460px;margin:0 auto;padding:48px 16px 36px;display:flex;flex-direction:column;gap:30px}
 .brand{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px}
-.stache{width:104px;height:auto;margin-bottom:12px}
-.eyebrow{font-family:var(--font-display);font-size:11px;font-weight:600;letter-spacing:.5em;padding-left:.5em;color:var(--muted)}
-.name{font-family:var(--font-display);font-weight:700;font-size:clamp(34px,11.4vw,52px);line-height:1;letter-spacing:.01em}
+.wordmark{width:100%;margin:0 0 4px}.wordmark img{width:100%;height:auto;display:block}
 .tag{font-family:var(--font-display);font-weight:600;font-size:12px;letter-spacing:.3em;padding-left:.3em;margin-top:10px}
 .rule{width:56px;height:3px;background:#e7b144;border-radius:2px;margin-top:16px}
+</style>
+<header class="brand">
+  <h1 class="wordmark"><img src="data:image/png;base64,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" alt="Barbearia Nortman"></h1>
+  <p class="tag">O NORTE DO HOMEM</p>
+  <div class="rule" aria-hidden="true"></div>
+</header>
+
+<style>
 .links{display:flex;flex-direction:column;gap:14px}
 .btn{display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:16px;border:1px solid var(--line);background:var(--panel);transition:transform .15s ease,border-color .15s ease}
 .btn:hover{transform:translateY(-2px);border-color:var(--ink)}
@@ -48,6 +63,34 @@ a{color:inherit;text-decoration:none}
 .btn.main .t{font-size:21px}
 .btn.main .s{color:#c9c6bd}
 .btn.main .go{color:#f6f5f2}
+</style>
+<nav class="links" aria-label="Contatos">
+  <a class="btn main" href="https://app.frizzar.com.br/p/hzhqhxdx" target="_blank" rel="noopener">
+    <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16.5" rx="3"/><path d="M8 2.5v4M16 2.5v4M3 10h18"/><path d="m9 15.5 2 2 4-4.2"/></svg></span>
+    <span class="txt"><span class="t">Agendar meu horário</span><span class="s">Pelo nosso sistema online</span></span>
+    <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </a>
+
+  <a class="btn" href="https://wa.me/5588996383958" target="_blank" rel="noopener">
+    <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.7-5.1A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 9.2c0 3 2.8 5.8 5.8 5.8l1.2-1.4-2-1-.9.7c-.9-.4-1.7-1.2-2.1-2.1l.7-.9-1-2z"/></svg></span>
+    <span class="txt"><span class="t">WhatsApp</span><span class="s">(88) 99638-3958</span></span>
+    <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </a>
+
+  <a class="btn" href="https://www.instagram.com/oficialbarbeariaqueiroz" target="_blank" rel="noopener">
+    <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></span>
+    <span class="txt"><span class="t">Instagram</span><span class="s">Siga a barbearia</span></span>
+    <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </a>
+
+  <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=R.+Cel.+Sindulfo+Chaves%2C+1729+-+Centro%2C+Limoeiro+do+Norte+-+CE%2C+62930-000" target="_blank" rel="noopener">
+    <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21.5s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9.5" r="2.6"/></svg></span>
+    <span class="txt"><span class="t">Como chegar</span><span class="s">R. Cel. Sindulfo Chaves, 1729, Centro<br>Limoeiro do Norte, CE</span></span>
+    <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+  </a>
+</nav>
+
+<style>
 .hours{border:1px solid var(--line);border-radius:16px;padding:18px 20px}
 .hours h2{display:flex;align-items:center;gap:10px;font-size:16px;font-weight:700;margin-bottom:6px}
 .hours h2 svg{flex:none;width:22px;height:22px;color:var(--accent)}
@@ -59,38 +102,6 @@ a{color:inherit;text-decoration:none}
 .hours .hint{font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px;margin-top:2px}
 footer{text-align:center;color:var(--muted);font-size:13px;padding-top:4px}
 </style>
-</head>
-<body>
-<main class="wrap">
-<header class="brand">
-  <img class="stache" src="data:image/png;base64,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" width="224" height="197" alt="Logo da Barbearia Nortman">
-  <div class="eyebrow">BARBEARIA</div>
-  <h1 class="name">NORTMAN</h1>
-  <p class="tag">O NORTE DO HOMEM</p>
-  <div class="rule" aria-hidden="true"></div>
-</header>
-<nav class="links" aria-label="Contatos">
-  <a class="btn main" href="https://app.frizzar.com.br/p/hzhqhxdx" target="_blank" rel="noopener">
-    <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16.5" rx="3"/><path d="M8 2.5v4M16 2.5v4M3 10h18"/><path d="m9 15.5 2 2 4-4.2"/></svg></span>
-    <span class="txt"><span class="t">Agendar meu horário</span><span class="s">Pelo nosso sistema online</span></span>
-    <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
-  </a>
-  <a class="btn" href="https://wa.me/5588996383958" target="_blank" rel="noopener">
-    <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.7-5.1A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 9.2c0 3 2.8 5.8 5.8 5.8l1.2-1.4-2-1-.9.7c-.9-.4-1.7-1.2-2.1-2.1l.7-.9-1-2z"/></svg></span>
-    <span class="txt"><span class="t">WhatsApp</span><span class="s">(88) 99638-3958</span></span>
-    <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
-  </a>
-  <a class="btn" href="https://www.instagram.com/oficialbarbeariaqueiroz" target="_blank" rel="noopener">
-    <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></span>
-    <span class="txt"><span class="t">Instagram</span><span class="s">Siga a barbearia</span></span>
-    <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
-  </a>
-  <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=R.+Cel.+Sindulfo+Chaves%2C+1729+-+Centro%2C+Limoeiro+do+Norte+-+CE%2C+62930-000" target="_blank" rel="noopener">
-    <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21.5s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9.5" r="2.6"/></svg></span>
-    <span class="txt"><span class="t">Como chegar</span><span class="s">R. Cel. Sindulfo Chaves, 1729, Centro<br>Limoeiro do Norte, CE</span></span>
-    <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
-  </a>
-</nav>
 <section class="hours" aria-labelledby="hrs">
   <h2 id="hrs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Horário de funcionamento</h2>
   <dl>
@@ -100,7 +111,9 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding-top:4px}
   </dl>
   <p class="hint">Garanta o seu horário antes de vir.</p>
 </section>
+
 <footer>Barbearia Nortman</footer>
+
 </main>
 </body>
 </html>
